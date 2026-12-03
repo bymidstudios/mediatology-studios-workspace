@@ -1,0 +1,896 @@
+{
+  "project": {
+    "name": "MEDIATOLOGY HQ",
+    "tagline": "THE SCIENCE OF NEXT-GEN MEDIA",
+    "version": "4.0 - Open World FPS",
+    "language": "Arabic RTL + English",
+    "ip_notice": "المحتوى الأصلي والملكية الفكرية محفوظة لـ MEDIATOLOGY | Founder | Mohammed Ismail Dego",
+    "founder": "Mohammed Ismail Dego",
+    "created_date": "2026-12-03",
+    "editable": true,
+    "description": "نسخة JSON قابلة للتعديل - عدل أي قيمة واحفظ وارجع ارفعها لي لاعادة بناء التطبيق"
+  },
+  "brand": {
+    "colors": {
+      "charcoal": "#0D0D0F",
+      "charcoal_light": "#1A1A1D",
+      "gold": "#D4AF37",
+      "gold_light": "#F2C94C",
+      "red": "#E50914",
+      "white": "#FFFFFF",
+      "human_blue": "#2E86FF",
+      "ai_gold": "#D4AF37"
+    },
+    "fonts": [
+      "POPPINS",
+      "EXO 2",
+      "Cairo",
+      "Tajawal"
+    ],
+    "logo": "M - Red/Gold circular",
+    "logo_files": [
+      "/mnt/data/photo4986406467290281457.jpeg",
+      "/mnt/data/photo6708764124881329744.jpeg"
+    ]
+  },
+  "building": {
+    "name": "MEDIATOLOGY HQ - 3 Levels Facade",
+    "floors": [
+      {
+        "id": "ground",
+        "name": "Ground Floor - الأرضي",
+        "name_en": "Ground Floor",
+        "areas": [
+          {
+            "id": "reception",
+            "name": "استقبال MEDIATOLOGY",
+            "name_en": "Reception",
+            "type": "client_flow",
+            "lighting": [
+              "night",
+              "daytime_natural"
+            ],
+            "images": [
+              "/mnt/data/photo8066296892043376072.jpeg",
+              "/mnt/data/resource/image_20261203_061948.webp",
+              "/mnt/data/resource/image_20261203_060757.webp"
+            ],
+            "description": "مدخل فاخر فحمي/ذهبي/أحمر، إضاءة نهارية طبيعية وليلية"
+          },
+          {
+            "id": "agency",
+            "name": "علاقات العملاء والحملات - AGENCY",
+            "name_en": "Agency - Client Relations & Campaigns",
+            "type": "client_flow",
+            "parent_unit": "AGENCY"
+          },
+          {
+            "id": "ops",
+            "name": "إدارة تشغيلية",
+            "name_en": "Operations",
+            "type": "shared"
+          },
+          {
+            "id": "meetings",
+            "name": "قاعات اجتماعات",
+            "name_en": "Meeting Rooms",
+            "type": "shared"
+          }
+        ]
+      },
+      {
+        "id": "first",
+        "name": "First Floor - الأول - STUDIOS",
+        "name_en": "First Floor - STUDIOS",
+        "departments": "10 departments + AI Agents Hub",
+        "wings": [
+          {
+            "id": "wing_a",
+            "name": "Wing A - Production & Creative",
+            "depts": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05"
+            ]
+          },
+          {
+            "id": "wing_b",
+            "name": "Wing B - Post-production & Finishing",
+            "depts": [
+              "06",
+              "07",
+              "08",
+              "09",
+              "10"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "second",
+        "name": "Second Floor - الثاني - ORIGINAL SERIES",
+        "name_en": "Second Floor - Original Series",
+        "areas": [
+          {
+            "id": "writers_room",
+            "name": "غرفة الكتابة - Writers Room",
+            "image": "/mnt/data/photo7923172273173982122.jpeg"
+          },
+          {
+            "id": "episode_dev",
+            "name": "تطوير الحلقات - Episode Development"
+          },
+          {
+            "id": "pitch_theater",
+            "name": "مسرح العرض - Pitch Theater"
+          }
+        ]
+      }
+    ],
+    "shared_spaces": [
+      {
+        "id": "tech_infra",
+        "name": "البنية التحتية التقنية"
+      },
+      {
+        "id": "archive",
+        "name": "الأرشيف - Archive"
+      },
+      {
+        "id": "equipment_storage",
+        "name": "مخزن المعدات - Equipment Storage"
+      }
+    ],
+    "cross_section_image": "/mnt/data/photo1096154578616078316.jpeg"
+  },
+  "company_structure": {
+    "parent": "MEDIATOLOGY",
+    "business_units": [
+      {
+        "id": "studios",
+        "name": "STUDIOS",
+        "departments_count": 10
+      },
+      {
+        "id": "agency",
+        "name": "AGENCY",
+        "description": "Client Relations & Campaigns"
+      },
+      {
+        "id": "original_series",
+        "name": "ORIGINAL SERIES",
+        "description": "Writers Room, Episode Dev, Pitch Theater"
+      }
+    ],
+    "departments_10": [
+      {
+        "id": "01",
+        "code": "DEPT-01",
+        "name_ar": "إدارة الإنتاج",
+        "name_en": "Production Management",
+        "floor": "First",
+        "wing": "A",
+        "color": "#D4AF37",
+        "pov_image": "/mnt/data/resource/image_20261203_063148.webp",
+        "tools": [
+          "Production Schedule Board",
+          "Team Assignments",
+          "Budget Tracker",
+          "Scheduling Screens"
+        ],
+        "mocap_tools": [
+          "Cameras - RED Komodo, Arri Alexa, lenses, gimbals"
+        ]
+      },
+      {
+        "id": "02",
+        "code": "DEPT-02",
+        "name_ar": "التطوير الإبداعي",
+        "name_en": "Creative Development",
+        "floor": "First",
+        "wing": "A",
+        "pov_image": "/mnt/data/resource/image_20261203_063151.webp",
+        "reference_image": "/mnt/data/photo3919819415355368281.jpeg",
+        "tools": [
+          "Idea Walls",
+          "Mood Boards",
+          "Key Visuals",
+          "Concept Art"
+        ],
+        "mocap_tools": [
+          "Concept Art Panels",
+          "Storyboard Tools"
+        ]
+      },
+      {
+        "id": "03",
+        "code": "DEPT-03",
+        "name_ar": "التخطيط قبل الإنتاج",
+        "name_en": "Pre-production Planning",
+        "floor": "First",
+        "wing": "A",
+        "pov_image": "/mnt/data/resource/image_20261203_060754.webp",
+        "reference_image": "/mnt/data/photo7181501595110716124.jpeg",
+        "tools": [
+          "Script Breakdown",
+          "Shot List",
+          "Location Scouting",
+          "Call Sheets"
+        ],
+        "mocap_tools": [
+          "Planning Screens",
+          "Previs Tools"
+        ]
+      },
+      {
+        "id": "04",
+        "code": "DEPT-04",
+        "name_ar": "إنتاج الصور والتصوير الفوتوغرافي",
+        "name_en": "Photo & Photography Production",
+        "floor": "First",
+        "wing": "A",
+        "pov_image": "/mnt/data/resource/image_20261203_060752_2.webp",
+        "reference_image": "/mnt/data/photo3387818107608905288.jpeg",
+        "tools": [
+          "Cyclorama Studio",
+          "Profoto Lighting",
+          "Medium Format Cameras",
+          "Tethering Station"
+        ],
+        "mocap_tools": [
+          "Cyclorama",
+          "Profoto Lights",
+          "Cameras"
+        ]
+      },
+      {
+        "id": "05",
+        "code": "DEPT-05",
+        "name_ar": "إنتاج الأفلام والفيديو",
+        "name_en": "Film & Video Production",
+        "floor": "First",
+        "wing": "A",
+        "pov_image": "/mnt/data/resource/image_20261203_060752_2.webp",
+        "tools": [
+          "Cinema Cameras",
+          "Dolly",
+          "Gimbal",
+          "Sound Boom"
+        ],
+        "mocap_tools": [
+          "Cinema Cameras",
+          "Lighting & Grip"
+        ]
+      },
+      {
+        "id": "06",
+        "code": "DEPT-06",
+        "name_ar": "الفن وتصميم الإنتاج",
+        "name_en": "Art & Production Design",
+        "floor": "First",
+        "wing": "B",
+        "pov_image": "/mnt/data/resource/image_20261203_063151.webp",
+        "reference_image": "/mnt/data/photo2600070629376131782.jpeg",
+        "tools": [
+          "3D Models",
+          "Set Design",
+          "Props Fabrication",
+          "Costume Design"
+        ],
+        "mocap_tools": [
+          "Art & Props Design",
+          "Scenic / Props Fabrication",
+          "3D Printers"
+        ]
+      },
+      {
+        "id": "07",
+        "code": "DEPT-07",
+        "name_ar": "المؤثرات البصرية والموشن جرافيك",
+        "name_en": "VFX & Motion Graphics",
+        "floor": "First",
+        "wing": "B",
+        "pov_image": "/mnt/data/resource/image_20261203_063151_1.webp",
+        "tools": [
+          "Houdini 20.5",
+          "Nuke",
+          "After Effects",
+          "2.5M Particles Simulation"
+        ],
+        "mocap_tools": [
+          "VFX Workstations",
+          "Particle Simulation",
+          "Virtual/360"
+        ]
+      },
+      {
+        "id": "08",
+        "code": "DEPT-08",
+        "name_ar": "المونتاج وتصحيح الألوان",
+        "name_en": "Editing & Color Correction",
+        "floor": "First",
+        "wing": "B",
+        "pov_image": "/mnt/data/resource/image_20261203_060752.webp",
+        "reference_image": "/mnt/data/photo2606536210876275551.jpeg",
+        "tools": [
+          "DaVinci Resolve Panels",
+          "Premiere Pro",
+          "Color Scopes",
+          "SSD FX CACHE"
+        ],
+        "mocap_tools": [
+          "Record & Editing",
+          "DaVinci Panels"
+        ]
+      },
+      {
+        "id": "09",
+        "code": "DEPT-09",
+        "name_ar": "الصوت والموسيقى",
+        "name_en": "Sound & Music",
+        "floor": "First",
+        "wing": "B",
+        "pov_image": "/mnt/data/resource/image_20261203_060752.webp",
+        "tools": [
+          "Neumann U87",
+          "Boom Mics",
+          "Mixing Console",
+          "Acoustic Panels"
+        ],
+        "mocap_tools": [
+          "Sound/Audio",
+          "Neumann Mics",
+          "Mixers"
+        ]
+      },
+      {
+        "id": "10",
+        "code": "DEPT-10",
+        "name_ar": "مراجعة الجودة والتسليم",
+        "name_en": "QC & Delivery",
+        "floor": "First",
+        "wing": "B",
+        "pov_image": "/mnt/data/resource/image_20261203_061950.webp",
+        "reference_image": "/mnt/data/photo2606536210876275551.jpeg",
+        "tools": [
+          "Waveform",
+          "Vectorscope",
+          "Audio Levels",
+          "Loudness -23 LUFS",
+          "HDR Metadata",
+          "Subtitle Checker"
+        ],
+        "mocap_tools": [
+          "QC / Quality Control",
+          "Scopes",
+          "Loudness Meters"
+        ],
+        "is_final_gate": true,
+        "qc_rules": {
+          "completed_only_by_human": true,
+          "qc_passed_resets_on_exit": true,
+          "deleted_at_logical": true,
+          "mfa_required": "aal2 + TOTP + Physical Key"
+        }
+      }
+    ]
+  },
+  "delivery_paths": {
+    "main_flow": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ],
+    "alternative_paths": [
+      {
+        "from": "04",
+        "to": "08",
+        "label": "Photo -> Editing direct"
+      },
+      {
+        "from": "05",
+        "to": "08",
+        "label": "Film -> Editing direct"
+      }
+    ],
+    "client_flow": "Reception -> Agency -> Meeting -> 01 Production",
+    "production_flow": "01 -> 02 -> 03 -> 04/05 -> 06 -> 07 -> 08 -> 09 -> 10 QC Gate",
+    "separation": "Client flow separated from Production flow"
+  },
+  "staff": {
+    "humans": [
+      {
+        "name": "Sarah Chen",
+        "name_ar": "سارة تشن",
+        "task_id": "HUM-48291",
+        "actor_type": "HUMAN",
+        "department": "Operations & Communications",
+        "dept_code": "OPS",
+        "role": "Operations Manager",
+        "token_id": "0x7A3F...92E1",
+        "version": "v2.1",
+        "card_color": "Gold #D4AF37",
+        "permissions": [
+          "submit_output",
+          "request_qc",
+          "approve_delivery"
+        ],
+        "mfa": "aal2"
+      },
+      {
+        "name": "Ahmed Hassan",
+        "name_ar": "أحمد حسن",
+        "task_id": "HUM-48292",
+        "actor_type": "HUMAN",
+        "department": "Production Management",
+        "dept_code": "01",
+        "role": "Producer",
+        "token_id": "0x7A3F...93F2",
+        "version": "v2.1",
+        "card_color": "Gold"
+      },
+      {
+        "name": "Layla Mansour",
+        "name_ar": "ليلى منصور",
+        "task_id": "HUM-48293",
+        "actor_type": "HUMAN",
+        "department": "Creative Development",
+        "dept_code": "02",
+        "role": "Creative Director",
+        "token_id": "0x7A3F...94G3",
+        "version": "v2.1",
+        "card_color": "Gold"
+      }
+    ],
+    "ai_agents": [
+      {
+        "name": "AION-07",
+        "task_id": "AGT-00117",
+        "actor_type": "AI AGENT",
+        "department": "Automation & Analytics",
+        "dept_code": "AI-HUB",
+        "role": "Creative Development Agent",
+        "token_id": "0xB9D2...AC78",
+        "version": "v3.0",
+        "card_color": "Black + Gold Circuit #0D0D0F",
+        "permissions": [
+          "list_my_tasks",
+          "claim_task",
+          "get_brief",
+          "submit_output",
+          "request_qc"
+        ],
+        "restrictions": [
+          "Cannot set Completed",
+          "Cannot approve delivery",
+          "qc_passed resets on exit"
+        ],
+        "lease_minutes": 30,
+        "token_expires_days": 30,
+        "granted_by": "1f8b..."
+      },
+      {
+        "name": "AION-Photo",
+        "task_id": "AGT-00118",
+        "actor_type": "AI AGENT",
+        "department": "Photo Production",
+        "dept_code": "04",
+        "role": "Photo Production Agent",
+        "token_id": "0xB9D2...AD89",
+        "version": "v3.0",
+        "lease_minutes": 30
+      },
+      {
+        "name": "AION-VFX",
+        "task_id": "AGT-00119",
+        "actor_type": "AI AGENT",
+        "department": "VFX & Motion",
+        "dept_code": "07",
+        "role": "VFX Agent - Houdini",
+        "token_id": "0xB9D2...AE90",
+        "version": "v3.0",
+        "lease_minutes": 30
+      },
+      {
+        "name": "AION-QC",
+        "task_id": "AGT-00120",
+        "actor_type": "AI AGENT",
+        "department": "QC & Delivery",
+        "dept_code": "10",
+        "role": "QC Assistant Agent",
+        "token_id": "0xB9D2...AF01",
+        "version": "v3.0",
+        "lease_minutes": 30
+      }
+    ]
+  },
+  "workspace_spec": {
+    "source_file": "Mediatology Workspace - 8 pages",
+    "governance": "Server-enforced permissions, audit log",
+    "tables": {
+      "tasks": [
+        "id",
+        "title",
+        "status",
+        "version",
+        "actor_id",
+        "actor_type",
+        "on_behalf_of",
+        "granted_by",
+        "deleted_at"
+      ],
+      "api_tokens": [
+        "token_hash",
+        "scopes",
+        "expires_at_30_days",
+        "revoked_at",
+        "last_used_at"
+      ],
+      "activity_log": [
+        "actor_type",
+        "actor_id",
+        "on_behalf_of",
+        "granted_by",
+        "version"
+      ]
+    },
+    "functions": {
+      "list_my_tasks": "Agent sees only own tasks",
+      "claim_task": "Lease 30min, no silent auto-resolution",
+      "get_brief": "Limited scope",
+      "submit_output": "Human -> Review, Agent -> Review",
+      "request_qc": "Triggers QC gate",
+      "approve_delivery": "Human only, MFA aal2 + TOTP + Physical Key"
+    },
+    "conflict_handling": {
+      "error_code": 409,
+      "message": "تغيّر هذا الحقل منذ فتحته بواسطة مستخدم آخر",
+      "rule": "No silent auto-resolution, must refresh"
+    },
+    "qc_gate": {
+      "completed_only_by_human_function": true,
+      "qc_passed_resets_on_exit": true,
+      "logical_deletion_deleted_at": true,
+      "audit_kept": true
+    }
+  },
+  "navigation": {
+    "modes": [
+      {
+        "id": "door_pov",
+        "name": "Door POV - الضغط على الباب",
+        "description": "Click any door -> enter interior POV"
+      },
+      {
+        "id": "free_world_topdown",
+        "name": "Free World Top-Down",
+        "description": "Top-down free roam with joystick"
+      },
+      {
+        "id": "fps_open_world",
+        "name": "Open World FPS - GTA / Call of Duty Style",
+        "description": "True FPS with PointerLock, WASD, mouse look"
+      }
+    ],
+    "fps_open_world": {
+      "engine": "Three.js",
+      "controls": {
+        "W": "Forward - للأمام",
+        "S": "Backward - للخلف",
+        "A": "Left / Strafe Left - شمال",
+        "D": "Right / Strafe Right - يمين",
+        "Mouse": "Look around - النظر",
+        "Shift": "Sprint - جري",
+        "Space": "Jump - قفز خفيف",
+        "E": "Interact - تفاعل",
+        "V": "Toggle POV / Third-Person",
+        "Tab": "Map - خريطة كاملة"
+      },
+      "mobile_controls": {
+        "left_joystick": "Movement - الحركة",
+        "right_drag": "Look - النظر",
+        "run_button": "Sprint - جري"
+      },
+      "perspectives": [
+        {
+          "id": "pov",
+          "name": "POV - منظور الشخص الأول",
+          "camera_height": "1.6m",
+          "hands_visible": true,
+          "description": "First-person like GTA/CoD, hands visible at bottom"
+        },
+        {
+          "id": "third_person",
+          "name": "Third-Person - منظور ثاني/ثالث",
+          "camera_distance": "3m behind, 1.8m high",
+          "character_visible": true,
+          "description": "Second perspective - camera behind player"
+        }
+      ],
+      "boundaries": "Only inside MEDIATOLOGY HQ - cannot exit building",
+      "collision": "Walls block, doors are triggers",
+      "hud": {
+        "hp": 100,
+        "stm": "85%",
+        "compass": "NE -> E -> SE",
+        "minimap": "MEDIATOLOGY HQ • GROUND FLOOR",
+        "objective": "THE SCIENCE OF NEXT-GEN MEDIA -> PROCEED TO MEDIATOLOGY STUDIOS LEVEL ENTER STUDIO 10-12",
+        "location": "RECEPTION -> STUDIOS HALL",
+        "controls_hint": "[SHIFT] SPRINT | [TAB] MAP | [E] INTERACT | [V] POV/THIRD"
+      },
+      "starting_point": "Reception",
+      "objective": "Walk forward from Reception to Studios Hall"
+    },
+    "live_simulation": {
+      "human_dot": {
+        "color": "Blue #2E86FF",
+        "task_id": "HUM-48291",
+        "label": "موظف بشري"
+      },
+      "ai_dot": {
+        "color": "Gold #D4AF37",
+        "task_id": "AGT-00117",
+        "label": "وكيل ذكاء AION-07"
+      },
+      "simultaneous": true,
+      "controls": [
+        "Play/Pause",
+        "Speed 0.5x-3x",
+        "Show Both / Human Only / AI Only",
+        "Reset"
+      ],
+      "conflict": "409 Conflict when both reach same node"
+    }
+  },
+  "mocap_360": {
+    "name": "Mocap 360° - عرض أدوات كل قسم بتقنية 360°",
+    "hero_image": "/mnt/data/resource/image_20261203_063153.webp",
+    "mode": "Draggable 360 rotation, circular hotspots",
+    "stations": [
+      {
+        "id": "cameras",
+        "name": "CAMERAS & OPTICS",
+        "equipment": [
+          "RED Komodo",
+          "Arri Alexa",
+          "Lenses",
+          "Gimbals",
+          "Tripods"
+        ]
+      },
+      {
+        "id": "lighting",
+        "name": "LIGHTING & GRIP",
+        "equipment": [
+          "Aputure 600d",
+          "Softboxes",
+          "C-Stands",
+          "Diffusers"
+        ]
+      },
+      {
+        "id": "art",
+        "name": "ART & PROPS DESIGN",
+        "equipment": [
+          "3D Printed Props",
+          "Costumes",
+          "Molds",
+          "Sculpting Tools"
+        ]
+      },
+      {
+        "id": "scenic",
+        "name": "SCENIC / PROPS FABRICATION",
+        "equipment": [
+          "3D Printers",
+          "Fabrication Benches",
+          "Power Tools"
+        ]
+      },
+      {
+        "id": "sound",
+        "name": "SOUND / AUDIO",
+        "equipment": [
+          "Neumann U87",
+          "Boom Mics",
+          "Mixers",
+          "Acoustic Panels"
+        ]
+      },
+      {
+        "id": "editing",
+        "name": "RECORD & EDITING",
+        "equipment": [
+          "DaVinci Resolve Panels",
+          "Premiere Workstations",
+          "SSD FX CACHE"
+        ]
+      },
+      {
+        "id": "qc",
+        "name": "QC / QUALITY CONTROL",
+        "equipment": [
+          "Scopes",
+          "Loudness Meters -23 LUFS",
+          "HDR Metadata",
+          "Subtitle Checker"
+        ]
+      },
+      {
+        "id": "virtual",
+        "name": "VIRTUAL / 360 & VR",
+        "equipment": [
+          "VR Headsets",
+          "4x Mocap Suits",
+          "Tracking Cameras Top Ring"
+        ]
+      }
+    ],
+    "mocap_center": {
+      "suits_count": 4,
+      "particles": "2.5M particles",
+      "flow": "Suit -> Tracking Cameras (Gold Ring) -> Software -> Asset Library",
+      "controls": [
+        "Auto-rotate",
+        "Zoom",
+        "Filter (all/cameras/lighting/art/sound/editing/QC)",
+        "Fullscreen"
+      ]
+    }
+  },
+  "qc_room": {
+    "name": "غرفة QC والتسليم - التفاصيل الدقيقة",
+    "hero_image": "/mnt/data/resource/image_20261203_061950.webp",
+    "stations": "QC STATION 01-10",
+    "monitors_per_station": 4,
+    "checks": [
+      {
+        "check": "Audio Levels",
+        "status": "PASS"
+      },
+      {
+        "check": "Color Space Rec.709",
+        "status": "PASS"
+      },
+      {
+        "check": "Loudness -23 LUFS",
+        "status": "PASS"
+      },
+      {
+        "check": "HDR Metadata",
+        "status": "REVIEW"
+      },
+      {
+        "check": "Subtitles",
+        "status": "VERIFIED"
+      }
+    ],
+    "mfa_device": "APPROVE DELIVERY? AUTH REQUIRED - aal2"
+  },
+  "reception": {
+    "name": "استقبال MEDIATOLOGY",
+    "versions": [
+      {
+        "id": "night",
+        "name": "نسخة ليلية",
+        "image": "/mnt/data/resource/image_20261203_060757.webp",
+        "lighting": "Gold LED + Red accents"
+      },
+      {
+        "id": "day",
+        "name": "نسخة نهارية",
+        "image": "/mnt/data/resource/image_20261203_061948.webp",
+        "lighting": "Natural daylight, glass facade, soft shadows, plants visible"
+      }
+    ]
+  },
+  "id_cards": {
+    "name": "مكتب طباعة كروت التعريف - Private Office",
+    "hero_image": "/mnt/data/resource/image_20261203_061949.webp",
+    "office_label": "SECURE PRINTING - AUTHORIZED PERSONNEL ONLY",
+    "templates": [
+      {
+        "type": "HUMAN",
+        "color": "Gold #D4AF37",
+        "fields": [
+          "Name",
+          "Task ID HUM-XXXXX",
+          "Department",
+          "Actor Type HUMAN",
+          "Token ID",
+          "Version",
+          "QR",
+          "Photo/Avatar",
+          "Permissions",
+          "MFA"
+        ]
+      },
+      {
+        "type": "AI AGENT",
+        "color": "Black + Gold Circuit #0D0D0F",
+        "fields": [
+          "Name AION-07",
+          "Task ID AGT-XXXXX",
+          "Department",
+          "Actor Type AI AGENT",
+          "Token ID",
+          "Version",
+          "QR",
+          "Avatar Circuit",
+          "Granted By",
+          "Lease"
+        ]
+      }
+    ],
+    "generator": {
+      "tabs": [
+        "Human Gold",
+        "AI Agent Black"
+      ],
+      "inputs": [
+        "Name",
+        "Task ID auto HUM-/AGT-",
+        "Department dropdown 10 depts",
+        "Actor Type",
+        "Token ID",
+        "Version",
+        "QR placeholder"
+      ],
+      "actions": [
+        "Preview Live",
+        "Print",
+        "Save to DB"
+      ]
+    }
+  },
+  "images": {
+    "uploaded_by_user_9": [
+      "/mnt/data/photo8066296892043376072.jpeg",
+      "/mnt/data/photo1096154578616078316.jpeg",
+      "/mnt/data/photo7923172273173982122.jpeg",
+      "/mnt/data/photo2606536210876275551.jpeg",
+      "/mnt/data/photo4792510439846584328.jpeg",
+      "/mnt/data/photo3387818107608905288.jpeg",
+      "/mnt/data/photo7181501595110716124.jpeg",
+      "/mnt/data/photo3919819415355368281.jpeg",
+      "/mnt/data/photo2600070629376131782.jpeg"
+    ],
+    "generated": [
+      "/mnt/data/resource/image_20261203_085100.webp",
+      "/mnt/data/resource/image_20261203_063148.webp",
+      "/mnt/data/resource/image_20261203_063151.webp",
+      "/mnt/data/resource/image_20261203_063151_1.webp",
+      "/mnt/data/resource/image_20261203_063153.webp",
+      "/mnt/data/resource/image_20261203_061948.webp",
+      "/mnt/data/resource/image_20261203_061950.webp",
+      "/mnt/data/resource/image_20261203_061949.webp"
+    ]
+  },
+  "artifacts": [
+    {
+      "id": "agentic_artifact_123376484696",
+      "name": "MEDIATOLOGY HQ - POV Navigation Rebuild",
+      "url": "container:///mnt/data/mediatology_hq_3d_architectural_agentic_artifact_123376484696_2caf8846c3d7.html"
+    },
+    {
+      "id": "agentic_artifact_503197292926",
+      "name": "MEDIATOLOGY HQ - Free World Navigation",
+      "url": "container:///mnt/data/mediatology_pov_navigation_mocap_agentic_artifact_503197292926_aa57b5796aa7.html"
+    },
+    {
+      "id": "agentic_artifact_490219417543",
+      "name": "MEDIATOLOGY - Open World FPS GTA Style",
+      "url": "container:///mnt/data/mediatology_open_world_fps_agentic_artifact_490219417543_bcfef347e3da.html"
+    }
+  ],
+  "how_to_edit": "عدل أي قيمة في هذا الملف (أسماء، ألوان، Task ID، أدوات، إلخ) واحفظه وارفع النسخة المعدلة لي، وسأعيد بناء التطبيق بنفس التعديلات. كل الأقسام قابلة للتعديل: departments_10, staff, navigation.fps_open_world.controls, mocap_360.stations, qc_room, id_cards, brand.colors"
+}
